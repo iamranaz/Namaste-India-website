@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Namaste India Rose Milk</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#474742",
+                    "on-secondary-container": "#670024",
+                    "primary-container": "#f8c8dc",
+                    "background": "#fff8f5",
+                    "surface-container-high": "#efe6e2",
+                    "error": "#ba1a1a",
+                    "outline": "#817478",
+                    "on-background": "#1e1b18",
+                    "tertiary-fixed": "#e4e3db",
+                    "surface-variant": "#e9e1dc",
+                    "on-primary-fixed": "#2e1221",
+                    "surface-container": "#f5ece7",
+                    "inverse-surface": "#34302c",
+                    "surface-container-low": "#fbf2ed",
+                    "inverse-on-surface": "#f8efea",
+                    "surface-bright": "#fff8f5",
+                    "secondary": "#b0284d",
+                    "on-surface-variant": "#4f4448",
+                    "tertiary-container": "#d7d5ce",
+                    "secondary-container": "#fd6385",
+                    "inverse-primary": "#e9bacd",
+                    "tertiary": "#5f5f59",
+                    "on-tertiary-fixed": "#1b1c17",
+                    "primary-fixed": "#ffd8e7",
+                    "on-secondary-fixed-variant": "#8f0737",
+                    "secondary-fixed-dim": "#ffb2bd",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed-dim": "#e9bacd",
+                    "on-primary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-container": "#5c5c56",
+                    "surface": "#fff8f5",
+                    "on-surface": "#1e1b18",
+                    "on-error-container": "#93000a",
+                    "surface-dim": "#e1d8d4",
+                    "primary": "#795465",
+                    "secondary-fixed": "#ffd9dd",
+                    "on-primary-container": "#765162",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed-dim": "#c8c7bf",
+                    "outline-variant": "#d2c3c7",
+                    "on-secondary-fixed": "#400013",
+                    "on-primary-fixed-variant": "#5f3c4d",
+                    "surface-tint": "#795465",
+                    "surface-container-highest": "#e9e1dc"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-gap": "80px",
+                    "base": "8px",
+                    "gutter": "24px",
+                    "container-padding": "24px"
+            },
+            "fontFamily": {
+                    "display-lg": [
+                            "Noto Serif"
+                    ],
+                    "headline-lg": [
+                            "Noto Serif"
+                    ],
+                    "headline-lg-mobile": [
+                            "Noto Serif"
+                    ],
+                    "body-lg": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "headline-md": [
+                            "Noto Serif"
+                    ],
+                    "body-md": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "label-md": [
+                            "Plus Jakarta Sans"
+                    ]
+            },
+            "fontSize": {
+                    "display-lg": [
+                            "48px",
+                            {
+                                    "lineHeight": "56px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "headline-lg": [
+                            "32px",
+                            {
+                                    "lineHeight": "40px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "headline-lg-mobile": [
+                            "28px",
+                            {
+                                    "lineHeight": "36px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-md": [
+                            "24px",
+                            {
+                                    "lineHeight": "32px",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "label-md": [
+                            "14px",
+                            {
+                                    "lineHeight": "20px",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "600"
+                            }
+                    ]
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+            margin: 0;
+            padding: 0;
+        }
+        canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            z-index: 0;
+        }
+        #scroll-container {
+            /* Height dictates how long the scroll animation is */
+            height: 500vh; 
+        }
+        .loading {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-family: sans-serif;
+            font-size: 1.5rem;
+            z-index: 10;
+            transition: opacity 0.5s ease;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-primary-container selection:text-on-primary-container">
+    <!-- TopNavBar -->
+    <nav class="fixed w-full top-0 z-50 bg-surface/30 backdrop-blur-md border-b border-surface-variant/30 shadow-[0_4px_32px_rgba(176,40,77,0.05)]">
+        <div class="flex justify-between items-center h-20 px-container-padding max-w-[1280px] mx-auto">
+            <a class="text-headline-lg font-display-lg font-bold text-secondary tracking-tight" href="#">Namaste India</a>
+            <div class="hidden md:flex items-center space-x-8 font-body-md text-body-md">
+                <a class="text-secondary font-bold border-b-2 border-secondary pb-1 hover:text-secondary transition-all duration-300" href="#shop">Shop</a>
+                <a class="text-secondary hover:text-secondary/80 transition-all duration-300" href="#flavor">Flavor</a>
+                <a class="text-secondary hover:text-secondary/80 transition-all duration-300" href="#story">Story</a>
+                <a class="text-secondary hover:text-secondary/80 transition-all duration-300" href="#nutrition">Nutrition</a>
+                <a class="text-secondary hover:text-secondary/80 transition-all duration-300" href="#reviews">Reviews</a>
+            </div>
+            <button class="hidden md:flex items-center justify-center px-6 py-2.5 bg-secondary text-on-secondary font-label-md text-label-md rounded-full hover:bg-secondary/90 transition-all duration-300 shadow-[0_4px_16px_rgba(176,40,77,0.2)] active:scale-95">
+                Order Now
+            </button>
+            <button class="md:hidden text-secondary">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">menu</span>
+            </button>
+        </div>
+    </nav>
+
+    <div id="loading" class="loading">Loading frames...</div>
+    <canvas id="hero-lightpass"></canvas>
+    
+    <!-- Hero Text Overlay -->
+    <div id="hero-text" class="fixed top-0 left-0 w-full h-[100vh] flex flex-col items-center justify-center z-[5] pointer-events-none transition-opacity duration-500">
+        <h1 class="font-display-lg text-[56px] lg:text-[80px] leading-tight text-secondary drop-shadow-lg text-center">
+            Namaste India
+        </h1>
+        <p class="font-body-lg text-body-lg text-primary max-w-2xl mx-auto mt-4 text-center drop-shadow-md">
+            the taste of india
+        </p>
+    </div>
+
+    <!-- This gives the scroll space for the canvas animation -->
+    <div id="scroll-container"></div>
+
+    <main class="relative z-10 bg-background">
+        <!-- Product Showcase -->
+        <section class="py-section-gap px-container-padding bg-surface-container-lowest" id="shop">
+            <div class="max-w-[1280px] mx-auto">
+                <div class="text-center mb-16 space-y-4">
+                    <h2 class="font-display-lg text-display-lg text-secondary">Iconic Design. Pure Taste.</h2>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Designed for the modern palate, our premium packaging preserves the fresh, cool essence of milk and rose.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Card 1 -->
+                    <div class="bg-surface rounded-[32px] p-8 shadow-[0_8px_32px_rgba(164,30,69,0.04)] hover:shadow-[0_16px_48px_rgba(164,30,69,0.08)] transition-shadow duration-500 flex flex-col items-center text-center group border border-surface-variant/50">
+                        <div class="w-24 h-24 mb-6 rounded-full bg-primary-fixed flex items-center justify-center text-primary group-hover:scale-110 transition-transform duration-500">
+                            <span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">local_florist</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-secondary mb-3">Real Botanical Extracts</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Infused with genuine rose petals for an authentic, delicate floral aroma that lingers.</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="bg-surface rounded-[32px] p-8 shadow-[0_8px_32px_rgba(164,30,69,0.04)] hover:shadow-[0_16px_48px_rgba(164,30,69,0.08)] transition-shadow duration-500 flex flex-col items-center text-center group transform md:-translate-y-8 border border-surface-variant/50">
+                        <div class="w-24 h-24 mb-6 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary group-hover:scale-110 transition-transform duration-500">
+                            <span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">water_drop</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-secondary mb-3">Silky Smooth Milk</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Sourced from the finest dairy, ensuring a rich, creamy texture that perfectly complements the rose.</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="bg-surface rounded-[32px] p-8 shadow-[0_8px_32px_rgba(164,30,69,0.04)] hover:shadow-[0_16px_48px_rgba(164,30,69,0.08)] transition-shadow duration-500 flex flex-col items-center text-center group border border-surface-variant/50">
+                        <div class="w-24 h-24 mb-6 rounded-full bg-primary-fixed flex items-center justify-center text-primary group-hover:scale-110 transition-transform duration-500">
+                            <span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">ac_unit</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-secondary mb-3">Always Refreshing</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Best served chilled. The ultimate cooling beverage for warm days and moments of relaxation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Flavor Highlights (Bento Grid) -->
+        <section class="py-section-gap px-container-padding bg-surface-container-low" id="flavor">
+            <div class="max-w-[1280px] mx-auto">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 auto-rows-[300px]">
+                    <!-- Large Feature -->
+                    <div class="lg:col-span-8 lg:row-span-2 rounded-[32px] overflow-hidden relative group shadow-lg">
+                        <img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A close-up, high-end macro shot of silky pink milk splashing softly around fresh, dewy pink rose petals. The lighting is bright, soft, and modern, creating a refreshing light-mode aesthetic. The background is a minimalist, creamy white space, emphasizing the creamy texture of the liquid and the delicate organic curves of the petals. The mood is indulgent and elegant, reflecting a premium dairy product." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDSQhkaLfbStOsv52oiQXLLZi7SlnSon0A41OzwR6AWbo52ff7iYoCSOCcTgqCs6IM67ho9V4fEV4lMZA9xvpUEsHnwrQ8dKpGTLiISMXGwjPZ0itLERsb12WImJx7ZVZHcFlXZWegTvBjXIef-dGzUj8EcegEnBIZoHxsZqez4YeQsjlkk1GMbJiUvlMas-MxWHuYnmQGewA4fOUK6CdP3p2X_qGGeW1UPP56H3mLaAPIpdtFPyXtnicVH48YImi_LqJgBQNqPUVl"/>
+                        <div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 p-10">
+                            <span class="inline-block px-4 py-1.5 bg-surface/20 backdrop-blur-md text-on-primary font-label-md text-label-md rounded-full mb-4">The Profile</span>
+                            <h3 class="font-display-lg text-headline-lg text-on-primary mb-2">A Symphony of Sweetness</h3>
+                            <p class="font-body-lg text-body-md text-surface-variant max-w-md">Delicate floral notes balanced perfectly with the rich, comforting taste of pure, chilled milk.</p>
+                        </div>
+                    </div>
+                    <!-- Small Feature 1 -->
+                    <div class="lg:col-span-4 lg:row-span-1 bg-secondary-fixed rounded-[32px] p-8 flex flex-col justify-between relative overflow-hidden shadow-sm">
+                        <div class="relative z-10">
+                            <h4 class="font-headline-md text-headline-md text-secondary mb-2">Subtle Pink</h4>
+                            <p class="font-body-md text-body-md text-on-surface-variant">A natural, inviting hue that promises a gentle flavor experience.</p>
+                        </div>
+                        <div class="absolute -bottom-10 -right-10 text-secondary-container opacity-20">
+                            <span class="material-symbols-outlined text-[120px]" style="font-variation-settings: 'FILL' 1;">palette</span>
+                        </div>
+                    </div>
+                    <!-- Small Feature 2 -->
+                    <div class="lg:col-span-4 lg:row-span-1 bg-surface rounded-[32px] p-8 flex flex-col justify-between shadow-[0_8px_32px_rgba(164,30,69,0.04)] border border-surface-variant/50">
+                        <div>
+                            <h4 class="font-headline-md text-headline-md text-primary mb-2">Velvet Texture</h4>
+                            <p class="font-body-md text-body-md text-on-surface-variant">Crafted to coat the palate smoothly, leaving a refreshing finish without heaviness.</p>
+                        </div>
+                        <div class="mt-4 flex gap-2">
+                            <span class="px-3 py-1 bg-surface-container-high rounded-full font-label-md text-[12px] text-on-surface-variant">Smooth</span>
+                            <span class="px-3 py-1 bg-surface-container-high rounded-full font-label-md text-[12px] text-on-surface-variant">Light</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="py-section-gap px-container-padding">
+            <div class="max-w-[1024px] mx-auto bg-primary-container rounded-[40px] p-12 lg:p-20 text-center relative overflow-hidden shadow-[0_16px_48px_rgba(164,30,69,0.1)] border border-primary-fixed">
+                <!-- Decorative Elements -->
+                <div class="absolute top-0 left-0 w-64 h-64 bg-secondary-fixed rounded-full blur-3xl opacity-50 -translate-x-1/2 -translate-y-1/2"></div>
+                <div class="absolute bottom-0 right-0 w-80 h-80 bg-inverse-primary rounded-full blur-3xl opacity-50 translate-x-1/3 translate-y-1/3"></div>
+                <div class="relative z-10 space-y-8">
+                    <h2 class="font-display-lg text-display-lg text-on-primary-container">Experience the Refreshment</h2>
+                    <p class="font-body-lg text-body-lg text-on-primary-fixed-variant max-w-xl mx-auto">
+                        Elevate your everyday moments with the delicate taste of Namaste India Rose Milk. Available now for delivery to your doorstep.
+                    </p>
+                    <div class="flex justify-center pt-4">
+                        <button class="px-10 py-5 bg-secondary text-on-secondary font-label-md text-[16px] rounded-full hover:bg-secondary/90 transition-all duration-300 shadow-[0_8px_24px_rgba(176,40,77,0.25)] hover:shadow-[0_12px_32px_rgba(176,40,77,0.3)] hover:-translate-y-1 flex items-center gap-2">
+                            <span>Order Namaste India</span>
+                            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_forward</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative z-10 w-full bg-surface-container-high py-section-gap px-container-padding">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter max-w-[1280px] mx-auto">
+            <div class="space-y-6 lg:col-span-1">
+                <a class="font-display-lg text-headline-md text-secondary block" href="#">Namaste India</a>
+                <p class="font-body-md text-body-md text-on-surface-variant">Crafted with fresh botanicals and pure milk. A timeless taste, reimagined.</p>
+            </div>
+            <div class="space-y-4">
+                <h4 class="font-label-md text-label-md text-on-surface uppercase tracking-wider mb-4">Explore</h4>
+                <a class="block font-body-md text-body-md text-on-surface-variant hover:text-secondary hover:underline underline-offset-8 decoration-primary transition-all ease-in-out duration-300" href="#">About Us</a>
+                <a class="block font-body-md text-body-md text-on-surface-variant hover:text-secondary hover:underline underline-offset-8 decoration-primary transition-all ease-in-out duration-300" href="#">Sustainability</a>
+                <a class="block font-body-md text-body-md text-on-surface-variant hover:text-secondary hover:underline underline-offset-8 decoration-primary transition-all ease-in-out duration-300" href="#">Store Locator</a>
+            </div>
+            <div class="space-y-4">
+                <h4 class="font-label-md text-label-md text-on-surface uppercase tracking-wider mb-4">Legal</h4>
+                <a class="block font-body-md text-body-md text-on-surface-variant hover:text-secondary hover:underline underline-offset-8 decoration-primary transition-all ease-in-out duration-300" href="#">Privacy Policy</a>
+                <a class="block font-body-md text-body-md text-on-surface-variant hover:text-secondary hover:underline underline-offset-8 decoration-primary transition-all ease-in-out duration-300" href="#">Terms of Service</a>
+                <a class="block font-body-md text-body-md text-on-surface-variant hover:text-secondary hover:underline underline-offset-8 decoration-primary transition-all ease-in-out duration-300" href="#">Contact</a>
+            </div>
+            <div class="space-y-4">
+                <h4 class="font-label-md text-label-md text-on-surface uppercase tracking-wider mb-4">Connect</h4>
+                <div class="flex gap-4">
+                    <a class="w-10 h-10 rounded-full bg-surface-variant flex items-center justify-center text-on-surface-variant hover:bg-secondary hover:text-on-secondary transition-colors duration-300" href="#">
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">camera_alt</span>
+                    </a>
+                    <a class="w-10 h-10 rounded-full bg-surface-variant flex items-center justify-center text-on-surface-variant hover:bg-secondary hover:text-on-secondary transition-colors duration-300" href="#">
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">thumb_up</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-[1280px] mx-auto mt-16 pt-8 border-t border-surface-variant/50 flex flex-col md:flex-row justify-between items-center gap-4">
+            <p class="font-body-md text-body-md text-on-surface-variant">© 2024 Namaste India. Crafted with fresh botanicals and pure milk.</p>
+        </div>
+    </footer>
+
+    <script>
+        const canvas = document.getElementById("hero-lightpass");
+        const context = canvas.getContext("2d");
+        const loadingScreen = document.getElementById("loading");
+
+        const frameCount = 252;
+        const currentFrame = index => (
+            `frames/ezgif-frame-${index.toString().padStart(3, '0')}.jpg`
+        )
+
+        // Store preloaded images to avoid re-assigning img.src and flickering
+        const images = [];
+        let targetFrame = 1;
+        let currentFrameIndex = 1;
+
+        const preloadImages = () => {
+            let loadedCount = 0;
+            for (let i = 1; i <= frameCount; i++) {
+                const img = new Image();
+                img.onload = () => {
+                    loadedCount++;
+                    if (loadedCount === frameCount) {
+                        loadingScreen.style.opacity = "0";
+                        setTimeout(() => loadingScreen.remove(), 500);
+                        // Start the render loop once fully loaded
+                        requestAnimationFrame(renderLoop);
+                    }
+                };
+                img.src = currentFrame(i);
+                images.push(img);
+            }
+        };
+
+        function resizeCanvas() {
+            // High DPI (Retina) display optimization
+            const dpr = window.devicePixelRatio || 1;
+            const rect = canvas.getBoundingClientRect();
+            
+            canvas.width = rect.width * dpr;
+            canvas.height = rect.height * dpr;
+            context.scale(dpr, dpr);
+            
+            // Render the current frame immediately to fill the resized canvas
+            renderFrame(Math.round(currentFrameIndex));
+        }
+
+        window.addEventListener('resize', resizeCanvas);
+
+        function renderFrame(index) {
+            // Ensure bounds
+            const imgIndex = Math.min(frameCount - 1, Math.max(0, index - 1));
+            const img = images[imgIndex];
+            
+            if (!img || !img.complete) return;
+            
+            const rect = canvas.getBoundingClientRect();
+            const hRatio = rect.width / img.width;
+            const vRatio = rect.height / img.height;
+            const ratio  = Math.max(hRatio, vRatio); // Use Math.max for cover
+            const centerShift_x = (rect.width - img.width * ratio) / 2;
+            const centerShift_y = (rect.height - img.height * ratio) / 2;
+            
+            context.clearRect(0, 0, rect.width, rect.height);
+            context.drawImage(img, 0, 0, img.width, img.height,
+                              centerShift_x, centerShift_y, img.width * ratio, img.height * ratio);
+        }
+
+        // Smooth scrubbing with Linear Interpolation (LERP)
+        function renderLoop() {
+            // Lerp towards targetFrame to add smoothness and inertia
+            currentFrameIndex += (targetFrame - currentFrameIndex) * 0.08;
+            
+            renderFrame(Math.round(currentFrameIndex));
+            
+            requestAnimationFrame(renderLoop);
+        }
+
+        window.addEventListener('scroll', () => {  
+            const scrollTop = document.documentElement.scrollTop;
+            const scrollContainerHeight = document.getElementById('scroll-container').offsetHeight;
+            
+            const scrollFraction = Math.max(0, Math.min(1, scrollTop / scrollContainerHeight));
+            
+            const frameIndex = Math.min(
+                frameCount,
+                Math.ceil(scrollFraction * frameCount)
+            );
+            
+            // Update target frame instead of jumping immediately
+            targetFrame = Math.max(1, frameIndex);
+            
+            // Fade out hero text after 30% of scroll animation
+            const heroText = document.getElementById('hero-text');
+            if (heroText) {
+                if (scrollFraction > 0.3) {
+                    heroText.style.opacity = '0';
+                } else {
+                    heroText.style.opacity = '1';
+                }
+            }
+        });
+
+        // Initialize
+        resizeCanvas();
+        preloadImages();
+    </script>
+</body>
+</html>
